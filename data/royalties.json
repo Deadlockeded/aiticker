@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "H.264 Is Magic (2016)",
-      "url": "https://news.ycombinator.com/item?id=50291054"
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "LLM Voice",
-      "url": "https://news.ycombinator.com/item?id=50290177"
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "artifactId": "the-paperclip",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: I Turned DOOM into a Transformer",
-      "url": "https://news.ycombinator.com/item?id=50297697"
-    }
-  },
-  {
-    "date": "2026-10-30",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "ZiChuanLan/agent-purge — One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes",
-      "url": "https://github.com/ZiChuanLan/agent-purge"
-    }
-  },
-  {
     "date": "2026-10-31",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1225,6 +1176,26 @@
   },
   {
     "date": "2026-11-28",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "nexu-io/opengame — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude C",
+      "url": "https://github.com/nexu-io/opengame"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://news.ycombinator.com/item?id=50678901"
+    }
+  },
+  {
+    "date": "2026-11-29",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
