@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-10-31",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI isn't replacing SREs, it's deskilling them",
-      "url": "https://news.ycombinator.com/item?id=50305693"
-    }
-  },
-  {
-    "date": "2026-10-31",
-    "artifactId": "the-token",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
-      "url": "https://news.ycombinator.com/item?id=50304122"
-    }
-  },
-  {
-    "date": "2026-10-31",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "url": "https://github.com/heydamir/unslop"
-    }
-  },
-  {
     "date": "2026-11-01",
     "artifactId": "as-an-ai",
     "payoutPerCopy": 6,
@@ -1201,6 +1162,66 @@
     "receipt": {
       "source": "gh",
       "headline": "nexu-io/opengame — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude C",
+      "url": "https://github.com/nexu-io/opengame"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://news.ycombinator.com/item?id=50635246"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Why I can't sell you a €1 email inbox",
+      "url": "https://news.ycombinator.com/item?id=50690685"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://news.ycombinator.com/item?id=50694304"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Self-hosted software development factory",
+      "url": "https://news.ycombinator.com/item?id=50693617"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "the-token",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://news.ycombinator.com/item?id=50694426"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Deep",
       "url": "https://github.com/nexu-io/opengame"
     }
   }
