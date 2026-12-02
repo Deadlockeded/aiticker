@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Bones may release proteins that slow aging and extend life span",
-      "url": "https://news.ycombinator.com/item?id=50331957"
-    }
-  },
-  {
-    "date": "2026-11-02",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-02",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "The AI cost of JavaScript frameworks",
-      "url": "https://news.ycombinator.com/item?id=50323088"
-    }
-  },
-  {
-    "date": "2026-11-02",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "url": "https://github.com/heydamir/unslop"
-    }
-  },
-  {
     "date": "2026-11-03",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1184,6 +1145,66 @@
       "source": "gh",
       "headline": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Deep",
       "url": "https://github.com/nexu-io/opengame"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "agi-in-two-weeks",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Kagi Us-East4 Outage",
+      "url": "https://news.ycombinator.com/item?id=50733106"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "the-compute-cluster",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://news.ycombinator.com/item?id=50730556"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://news.ycombinator.com/item?id=50726701"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://news.ycombinator.com/item?id=50730556"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "The end of freelance web development",
+      "url": "https://news.ycombinator.com/item?id=50732864"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "sherwinvishesh/clara — Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a ",
+      "url": "https://github.com/sherwinvishesh/clara"
     }
   }
 ]

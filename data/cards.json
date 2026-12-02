@@ -44,12 +44,12 @@
     "wikipediaSlug": "Sam_Altman",
     "openalexId": "A5113523936",
     "signals": {
-      "attention7d": 76938,
-      "attentionDelta": -46.8,
+      "attention7d": 72650,
+      "attentionDelta": -49.6,
       "citations": 189,
       "hIndex": 6,
       "works": 22,
-      "hnMentions7d": 3
+      "hnMentions7d": 2
     },
     "priceHistory": [
       {
@@ -689,6 +689,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 3106.14
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2982.89
       }
     ],
     "quips": [
@@ -749,9 +753,9 @@
     "wikipediaSlug": "Ilya_Sutskever",
     "openalexId": "A5006446297",
     "signals": {
-      "attention7d": 21162,
-      "attentionDelta": -47.3,
-      "citations": 580194,
+      "attention7d": 20249,
+      "attentionDelta": -51.4,
+      "citations": 581414,
       "hIndex": 74,
       "works": 107,
       "hnMentions7d": 0
@@ -1394,6 +1398,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2380.15
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2282.28
       }
     ],
     "quips": [
@@ -1455,13 +1463,13 @@
     "openalexId": "A5009290031",
     "githubUser": "karpathy",
     "signals": {
-      "attention7d": 14537,
-      "attentionDelta": 42.4,
-      "citations": 83024,
+      "attention7d": 14401,
+      "attentionDelta": 39,
+      "citations": 83163,
       "hIndex": 19,
       "works": 25,
-      "stars": 414336,
-      "ghFollowers": 235375,
+      "stars": 414546,
+      "ghFollowers": 235604,
       "hnMentions7d": 2
     },
     "priceHistory": [
@@ -2102,6 +2110,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1629.8
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1680.65
       }
     ],
     "quips": [
@@ -2130,7 +2142,7 @@
       "yearsInField": 30
     },
     "stats": {
-      "rating": 91,
+      "rating": 90,
       "innovation": 95,
       "influence": 93,
       "momentum": 87
@@ -2157,12 +2169,12 @@
     "wikipediaSlug": "Demis_Hassabis",
     "openalexId": "A5005349213",
     "signals": {
-      "attention7d": 15229,
-      "attentionDelta": -21.9,
-      "citations": 300814,
+      "attention7d": 15152,
+      "attentionDelta": -16.1,
+      "citations": 301435,
       "hIndex": 104,
       "works": 169,
-      "hnMentions7d": 1
+      "hnMentions7d": 0
     },
     "priceHistory": [
       {
@@ -2802,6 +2814,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2128.47
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2065.97
       }
     ],
     "quips": [
@@ -2850,9 +2866,9 @@
     ],
     "wikipediaSlug": "Jensen_Huang",
     "signals": {
-      "attention7d": 572531,
-      "attentionDelta": -12.8,
-      "hnMentions7d": 34
+      "attention7d": 364575,
+      "attentionDelta": -52.4,
+      "hnMentions7d": 30
     },
     "priceHistory": [
       {
@@ -3492,6 +3508,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 3063.69
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2935.26
       }
     ],
     "quips": [
@@ -3547,12 +3567,12 @@
     "wikipediaSlug": "Geoffrey_Hinton",
     "openalexId": "A5108093963",
     "signals": {
-      "attention7d": 22842,
-      "attentionDelta": -14,
-      "citations": 690778,
+      "attention7d": 22230,
+      "attentionDelta": -18,
+      "citations": 691604,
       "hIndex": 161,
       "works": 517,
-      "hnMentions7d": 3
+      "hnMentions7d": 1
     },
     "priceHistory": [
       {
@@ -4192,6 +4212,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2818.52
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2777.93
       }
     ],
     "quips": [
@@ -4231,12 +4255,12 @@
     "githubOrg": "openai",
     "hfOrg": "openai",
     "signals": {
-      "attention7d": 46092,
-      "attentionDelta": -40,
-      "stars": 556784,
-      "hfDownloads30d": 53536854,
-      "hfLikes": 33191,
-      "hnMentions7d": 85
+      "attention7d": 44976,
+      "attentionDelta": -41.1,
+      "stars": 557164,
+      "hfDownloads30d": 53413914,
+      "hfLikes": 31712,
+      "hnMentions7d": 80
     },
     "priceHistory": [
       {
@@ -4876,6 +4900,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1835.91
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1775.55
       }
     ],
     "quips": [
@@ -4932,12 +4960,12 @@
     "wikipediaSlug": "Dario_Amodei",
     "openalexId": "A5066197394",
     "signals": {
-      "attention7d": 115792,
-      "attentionDelta": -74.5,
-      "citations": 154002,
+      "attention7d": 102573,
+      "attentionDelta": -77.9,
+      "citations": 154309,
       "hIndex": 40,
       "works": 51,
-      "hnMentions7d": 4
+      "hnMentions7d": 2
     },
     "priceHistory": [
       {
@@ -5577,6 +5605,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 4676.29
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 4384.86
       }
     ],
     "quips": [
@@ -5632,11 +5664,11 @@
     "wikipediaSlug": "Yann_LeCun",
     "openalexId": "A5001226970",
     "signals": {
-      "attention7d": 8834,
-      "attentionDelta": 1.7,
-      "citations": 369636,
+      "attention7d": 8377,
+      "attentionDelta": -11.2,
+      "citations": 370351,
       "hIndex": 160,
-      "works": 523,
+      "works": 524,
       "hnMentions7d": 1
     },
     "priceHistory": [
@@ -6277,6 +6309,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2395.82
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2374.35
       }
     ],
     "quips": [
@@ -6330,8 +6366,8 @@
     ],
     "wikipediaSlug": "Elon_Musk",
     "signals": {
-      "attention7d": 131301,
-      "attentionDelta": -17.7,
+      "attention7d": 129550,
+      "attentionDelta": -17.4,
       "hnMentions7d": 19
     },
     "priceHistory": [
@@ -6972,6 +7008,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1357.33
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1338.44
       }
     ],
     "quips": [
@@ -7022,9 +7062,9 @@
     "wikipediaSlug": "Liang_Wenfeng",
     "openalexId": "A5009435651",
     "signals": {
-      "attention7d": 11887,
-      "attentionDelta": 292.6,
-      "citations": 2975,
+      "attention7d": 14589,
+      "attentionDelta": 206.8,
+      "citations": 2977,
       "hIndex": 26,
       "works": 97,
       "hnMentions7d": 0
@@ -7667,6 +7707,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2104.74
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2273.12
       }
     ],
     "quips": [
@@ -7706,12 +7750,12 @@
     "githubOrg": "google-deepmind",
     "hfOrg": "google",
     "signals": {
-      "attention7d": 8125,
-      "attentionDelta": -3.8,
-      "stars": 69148,
-      "hfDownloads30d": 55713491,
-      "hfLikes": 37990,
-      "hnMentions7d": 6
+      "attention7d": 8197,
+      "attentionDelta": -4,
+      "stars": 69288,
+      "hfDownloads30d": 55341828,
+      "hfLikes": 36691,
+      "hnMentions7d": 5
     },
     "priceHistory": [
       {
@@ -8351,6 +8395,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1507.94
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1503.11
       }
     ],
     "quips": [
@@ -8379,7 +8427,7 @@
       "modelCount": 6
     },
     "stats": {
-      "rating": 88,
+      "rating": 87,
       "innovation": 90,
       "influence": 97,
       "momentum": 92
@@ -8390,12 +8438,12 @@
     "githubOrg": "NVIDIA",
     "hfOrg": "nvidia",
     "signals": {
-      "attention7d": 198687,
-      "attentionDelta": -20.2,
-      "stars": 119775,
-      "hfDownloads30d": 25778885,
-      "hfLikes": 18993,
-      "hnMentions7d": 107
+      "attention7d": 123222,
+      "attentionDelta": -56.8,
+      "stars": 150238,
+      "hfDownloads30d": 25772750,
+      "hfLikes": 17584,
+      "hnMentions7d": 120
     },
     "priceHistory": [
       {
@@ -9035,6 +9083,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1515.41
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1420.72
       }
     ],
     "quips": [
@@ -9063,7 +9115,7 @@
       "yearsInField": 12
     },
     "stats": {
-      "rating": 85,
+      "rating": 86,
       "innovation": 93,
       "influence": 83,
       "momentum": 94
@@ -9084,10 +9136,10 @@
     "wikipediaSlug": "Greg_Brockman",
     "githubUser": "gdb",
     "signals": {
-      "attention7d": 7771,
-      "attentionDelta": -64.1,
+      "attention7d": 7650,
+      "attentionDelta": -65.6,
       "stars": 1510,
-      "ghFollowers": 4018,
+      "ghFollowers": 4019,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -9728,6 +9780,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2121.27
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2047.38
       }
     ],
     "quips": [
@@ -9782,8 +9838,8 @@
     "dailyBlurb": "Two billion dollars raised on a blank page. The bet is entirely on her judgment.",
     "wikipediaSlug": "Mira_Murati",
     "signals": {
-      "attention7d": 11229,
-      "attentionDelta": -52.5,
+      "attention7d": 10403,
+      "attentionDelta": -57.9,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -10424,6 +10480,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1926.06
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1836.84
       }
     ],
     "quips": [
@@ -10479,12 +10539,12 @@
     "wikipediaSlug": "Yoshua_Bengio",
     "openalexId": "A5086198262",
     "signals": {
-      "attention7d": 4919,
-      "attentionDelta": 7.8,
-      "citations": 762809,
+      "attention7d": 4464,
+      "attentionDelta": -10.9,
+      "citations": 763809,
       "hIndex": 240,
-      "works": 1440,
-      "hnMentions7d": 1
+      "works": 1441,
+      "hnMentions7d": 0
     },
     "priceHistory": [
       {
@@ -11124,6 +11184,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2056.25
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2038.32
       }
     ],
     "quips": [
@@ -11178,9 +11242,9 @@
     "wikipediaSlug": "Fei-Fei_Li",
     "openalexId": "A5100450462",
     "signals": {
-      "attention7d": 6164,
-      "attentionDelta": -24.4,
-      "citations": 313471,
+      "attention7d": 5959,
+      "attentionDelta": -20.3,
+      "citations": 314213,
       "hIndex": 169,
       "works": 579,
       "hnMentions7d": 0
@@ -11823,6 +11887,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1725.2
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1697.18
       }
     ],
     "quips": [
@@ -11877,9 +11945,9 @@
     "wikipediaSlug": "Andrew_Ng",
     "openalexId": "A5112456378",
     "signals": {
-      "attention7d": 3818,
-      "attentionDelta": -6.6,
-      "citations": 4147,
+      "attention7d": 3910,
+      "attentionDelta": -5.2,
+      "citations": 4155,
       "hIndex": 7,
       "works": 36,
       "hnMentions7d": 0
@@ -12522,6 +12590,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1185.19
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1180.26
       }
     ],
     "quips": [
@@ -12582,12 +12654,12 @@
     "wikipediaSlug": "Jeff_Dean",
     "openalexId": "A5011889606",
     "signals": {
-      "attention7d": 1721,
-      "attentionDelta": -29.6,
-      "citations": 134509,
+      "attention7d": 1757,
+      "attentionDelta": -18.2,
+      "citations": 134760,
       "hIndex": 33,
       "works": 54,
-      "hnMentions7d": 0
+      "hnMentions7d": 1
     },
     "priceHistory": [
       {
@@ -13227,6 +13299,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 764.97
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 753.83
       }
     ],
     "quips": [
@@ -13281,9 +13357,9 @@
     "wikipediaSlug": "Noam_Shazeer",
     "openalexId": "A5021878400",
     "signals": {
-      "attention7d": 4633,
-      "attentionDelta": 124.6,
-      "citations": 222704,
+      "attention7d": 4530,
+      "attentionDelta": 86.7,
+      "citations": 223242,
       "hIndex": 38,
       "works": 56,
       "hnMentions7d": 0
@@ -13926,6 +14002,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1982.15
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2119.63
       }
     ],
     "quips": [
@@ -13980,9 +14060,9 @@
     "wikipediaSlug": "Jan_Leike",
     "openalexId": "A5090592321",
     "signals": {
-      "attention7d": 1458,
-      "attentionDelta": -52.6,
-      "citations": 78690,
+      "attention7d": 1467,
+      "attentionDelta": -51.2,
+      "citations": 78916,
       "hIndex": 33,
       "works": 72,
       "hnMentions7d": 0
@@ -14625,6 +14705,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1622.07
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1555.63
       }
     ],
     "quips": [
@@ -14673,8 +14757,8 @@
     ],
     "wikipediaSlug": "Eliezer_Yudkowsky",
     "signals": {
-      "attention7d": 11655,
-      "attentionDelta": -27.4,
+      "attention7d": 12507,
+      "attentionDelta": -22.3,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -15315,6 +15399,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2367.61
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2325.37
       }
     ],
     "quips": [
@@ -15363,8 +15451,8 @@
     ],
     "wikipediaSlug": "Alexandr_Wang",
     "signals": {
-      "attention7d": 31432,
-      "attentionDelta": 20.9,
+      "attention7d": 25937,
+      "attentionDelta": -23.6,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -16005,6 +16093,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2411.99
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2366.45
       }
     ],
     "quips": [
@@ -16054,9 +16146,9 @@
     "wikipediaSlug": "Perplexity_AI",
     "openalexId": "A5112594303",
     "signals": {
-      "attention7d": 12050,
-      "attentionDelta": -22.6,
-      "citations": 12471,
+      "attention7d": 11953,
+      "attentionDelta": -19.5,
+      "citations": 12502,
       "hIndex": 17,
       "works": 23,
       "hnMentions7d": 0
@@ -16699,6 +16791,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1072.13
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1055.4
       }
     ],
     "quips": [
@@ -16737,10 +16833,10 @@
     "wikipediaSlug": "Anthropic",
     "githubOrg": "anthropics",
     "signals": {
-      "attention7d": 81474,
-      "attentionDelta": -74.3,
-      "stars": 640052,
-      "hnMentions7d": 103
+      "attention7d": 74365,
+      "attentionDelta": -76.9,
+      "stars": 641242,
+      "hnMentions7d": 99
     },
     "priceHistory": [
       {
@@ -17380,6 +17476,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 3538.46
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 3320.77
       }
     ],
     "quips": [
@@ -17408,7 +17508,7 @@
       "modelCount": 8
     },
     "stats": {
-      "rating": 84,
+      "rating": 85,
       "innovation": 87,
       "influence": 91,
       "momentum": 82
@@ -17418,12 +17518,12 @@
     "githubOrg": "facebookresearch",
     "hfOrg": "meta-llama",
     "signals": {
-      "attention7d": 2844,
-      "attentionDelta": -0.6,
-      "stars": 100028,
-      "hfDownloads30d": 10034424,
-      "hfLikes": 69119,
-      "hnMentions7d": 0
+      "attention7d": 2813,
+      "attentionDelta": -3.2,
+      "stars": 100054,
+      "hfDownloads30d": 10070511,
+      "hfLikes": 67351,
+      "hnMentions7d": 1
     },
     "priceHistory": [
       {
@@ -18063,6 +18163,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1064.19
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1080.47
       }
     ],
     "quips": [
@@ -18101,10 +18205,10 @@
     "wikipediaSlug": "SpaceXAI",
     "githubOrg": "xai-org",
     "signals": {
-      "attention7d": 7699,
-      "attentionDelta": -15.8,
-      "stars": 121776,
-      "hnMentions7d": 2
+      "attention7d": 8007,
+      "attentionDelta": -10.6,
+      "stars": 121848,
+      "hnMentions7d": 1
     },
     "priceHistory": [
       {
@@ -18744,6 +18848,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 950.89
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 942.83
       }
     ],
     "quips": [
@@ -18783,12 +18891,12 @@
     "githubOrg": "mistralai",
     "hfOrg": "mistralai",
     "signals": {
-      "attention7d": 6990,
-      "attentionDelta": -15.7,
-      "stars": 26096,
-      "hfDownloads30d": 7739112,
-      "hfLikes": 39080,
-      "hnMentions7d": 6
+      "attention7d": 6814,
+      "attentionDelta": -16.1,
+      "stars": 26116,
+      "hfDownloads30d": 7738764,
+      "hfLikes": 37066,
+      "hnMentions7d": 8
     },
     "priceHistory": [
       {
@@ -19428,6 +19536,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1421.06
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1402.76
       }
     ],
     "quips": [
@@ -19467,12 +19579,12 @@
     "githubOrg": "huggingface",
     "hfOrg": "HuggingFaceH4",
     "signals": {
-      "attention7d": 10493,
-      "attentionDelta": -42.3,
-      "stars": 422752,
-      "hfDownloads30d": 213579,
-      "hfLikes": 4142,
-      "hnMentions7d": 6
+      "attention7d": 10400,
+      "attentionDelta": -34.6,
+      "stars": 422976,
+      "hfDownloads30d": 207160,
+      "hfLikes": 4114,
+      "hnMentions7d": 7
     },
     "priceHistory": [
       {
@@ -20112,6 +20224,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 544.29
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 529.22
       }
     ],
     "quips": [
@@ -20161,8 +20277,8 @@
     ],
     "wikipediaSlug": "Hugging_Face",
     "signals": {
-      "attention7d": 10493,
-      "attentionDelta": -42.3,
+      "attention7d": 10400,
+      "attentionDelta": -34.6,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -20803,6 +20919,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 713.1
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 693.36
       }
     ],
     "quips": [
@@ -20853,9 +20973,9 @@
     "wikipediaSlug": "Arthur_Mensch",
     "openalexId": "A5110691380",
     "signals": {
-      "attention7d": 2478,
-      "attentionDelta": -63.4,
-      "citations": 55219,
+      "attention7d": 2028,
+      "attentionDelta": -65.7,
+      "citations": 55397,
       "hIndex": 32,
       "works": 66,
       "hnMentions7d": 0
@@ -21498,6 +21618,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 3721.93
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 3526.31
       }
     ],
     "quips": [
@@ -21552,10 +21676,10 @@
     "wikipediaSlug": "George_Hotz",
     "githubUser": "geohot",
     "signals": {
-      "attention7d": 4071,
-      "attentionDelta": 83.5,
-      "stars": 20484,
-      "ghFollowers": 47833,
+      "attention7d": 6726,
+      "attentionDelta": 224.5,
+      "stars": 20490,
+      "ghFollowers": 47913,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -22196,6 +22320,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1624.9
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1754.89
       }
     ],
     "quips": [
@@ -22245,9 +22373,9 @@
     "wikipediaSlug": "Aidan_Gomez",
     "openalexId": "A5079288315",
     "signals": {
-      "attention7d": 1468,
-      "attentionDelta": -22.9,
-      "citations": 134236,
+      "attention7d": 1503,
+      "attentionDelta": -17.2,
+      "citations": 134501,
       "hIndex": 19,
       "works": 27,
       "hnMentions7d": 0
@@ -22890,6 +23018,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2350.85
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2318.5
       }
     ],
     "quips": [
@@ -22944,9 +23076,9 @@
     "wikipediaSlug": "John_Schulman",
     "openalexId": "A5009037058",
     "signals": {
-      "attention7d": 1702,
-      "attentionDelta": -44.4,
-      "citations": 130263,
+      "attention7d": 1601,
+      "attentionDelta": -49.7,
+      "citations": 130600,
       "hIndex": 39,
       "works": 51,
       "hnMentions7d": 0
@@ -23589,6 +23721,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2008.88
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1929.01
       }
     ],
     "quips": [
@@ -23643,9 +23779,9 @@
     "wikipediaSlug": "Chris_Olah",
     "openalexId": "A5039751155",
     "signals": {
-      "attention7d": 6854,
-      "attentionDelta": -78.2,
-      "citations": 43797,
+      "attention7d": 6098,
+      "attentionDelta": -80.7,
+      "citations": 43870,
       "hIndex": 27,
       "works": 32,
       "hnMentions7d": 0
@@ -24288,6 +24424,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 3684.61
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 3446.73
       }
     ],
     "quips": [
@@ -24336,9 +24476,9 @@
     ],
     "wikipediaSlug": "Sundar_Pichai",
     "signals": {
-      "attention7d": 15933,
-      "attentionDelta": -10.2,
-      "hnMentions7d": 1
+      "attention7d": 15860,
+      "attentionDelta": -11.6,
+      "hnMentions7d": 2
     },
     "priceHistory": [
       {
@@ -24978,6 +25118,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1648.84
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1633.54
       }
     ],
     "quips": [
@@ -25026,8 +25170,8 @@
     ],
     "wikipediaSlug": "Satya_Nadella",
     "signals": {
-      "attention7d": 12443,
-      "attentionDelta": -37.4,
+      "attention7d": 11194,
+      "attentionDelta": -43.3,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -25668,6 +25812,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1118.16
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1079.43
       }
     ],
     "quips": [
@@ -25716,8 +25864,8 @@
     ],
     "wikipediaSlug": "Mark_Zuckerberg",
     "signals": {
-      "attention7d": 37845,
-      "attentionDelta": 11.3,
+      "attention7d": 36542,
+      "attentionDelta": 6.3,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -26358,6 +26506,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2224.76
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2235.97
       }
     ],
     "quips": [
@@ -26396,12 +26548,12 @@
     "githubOrg": "microsoft",
     "hfOrg": "microsoft",
     "signals": {
-      "attention7d": 25530,
-      "attentionDelta": -25.1,
-      "stars": 454725,
-      "hfDownloads30d": 54606182,
-      "hfLikes": 29040,
-      "hnMentions7d": 51
+      "attention7d": 24033,
+      "attentionDelta": -28.9,
+      "stars": 804811,
+      "hfDownloads30d": 53927953,
+      "hfLikes": 27935,
+      "hnMentions7d": 49
     },
     "priceHistory": [
       {
@@ -27041,6 +27193,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 2106.67
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 2057.96
       }
     ],
     "quips": [
@@ -27077,9 +27233,9 @@
     "flavorText": "Their API status page is the industry's heartbeat monitor.",
     "wikipediaSlug": "Apple_Inc.",
     "signals": {
-      "attention7d": 30956,
-      "attentionDelta": -5,
-      "hnMentions7d": 68
+      "attention7d": 30800,
+      "attentionDelta": -4.5,
+      "hnMentions7d": 77
     },
     "priceHistory": [
       {
@@ -27719,6 +27875,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1291.77
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1287.12
       }
     ],
     "quips": [
@@ -27755,9 +27915,9 @@
     "flavorText": "Went viral once. The servers remember.",
     "wikipediaSlug": "Amazon_Web_Services",
     "signals": {
-      "attention7d": 15307,
-      "attentionDelta": -3.5,
-      "hnMentions7d": 47
+      "attention7d": 15520,
+      "attentionDelta": -1.7,
+      "hnMentions7d": 59
     },
     "priceHistory": [
       {
@@ -28397,6 +28557,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1677.74
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1675.46
       }
     ],
     "quips": [
@@ -28436,12 +28600,12 @@
     "githubOrg": "deepseek-ai",
     "hfOrg": "deepseek-ai",
     "signals": {
-      "attention7d": 15860,
-      "attentionDelta": -2.6,
-      "stars": 658277,
-      "hfDownloads30d": 24498173,
-      "hfLikes": 79817,
-      "hnMentions7d": 13
+      "attention7d": 15135,
+      "attentionDelta": -12,
+      "stars": 659481,
+      "hfDownloads30d": 24866612,
+      "hfLikes": 74902,
+      "hnMentions7d": 14
     },
     "priceHistory": [
       {
@@ -29081,6 +29245,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1369.85
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1356.7
       }
     ],
     "quips": [
@@ -29118,9 +29286,9 @@
     "dailyBlurb": "The first real dent in the search monopoly in twenty years — and every browser deal makes it bigger.",
     "wikipediaSlug": "Perplexity_AI",
     "signals": {
-      "attention7d": 12050,
-      "attentionDelta": -22.6,
-      "hnMentions7d": 9
+      "attention7d": 11953,
+      "attentionDelta": -19.5,
+      "hnMentions7d": 13
     },
     "priceHistory": [
       {
@@ -29760,6 +29928,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1086.39
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1069.44
       }
     ],
     "quips": [
@@ -29797,9 +29969,9 @@
     "dailyBlurb": "Zero investors, nine figures of revenue, and half the internet's fantasy art. The bootstrapped anomaly.",
     "wikipediaSlug": "Midjourney",
     "signals": {
-      "attention7d": 2882,
-      "attentionDelta": -3.2,
-      "hnMentions7d": 1
+      "attention7d": 2841,
+      "attentionDelta": -2.4,
+      "hnMentions7d": 0
     },
     "priceHistory": [
       {
@@ -30439,6 +30611,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 715.52
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 714.15
       }
     ],
     "quips": [
@@ -30476,9 +30652,9 @@
     "dailyBlurb": "The fastest-growing developer tool ever built. The 'AI writes the code' future is already their present.",
     "wikipediaSlug": "Cursor_(company)",
     "signals": {
-      "attention7d": 6292,
-      "attentionDelta": 0.9,
-      "hnMentions7d": 12
+      "attention7d": 7883,
+      "attentionDelta": 25.5,
+      "hnMentions7d": 15
     },
     "priceHistory": [
       {
@@ -31118,6 +31294,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 579.76
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 591.59
       }
     ],
     "quips": [
@@ -31156,9 +31336,9 @@
     "wikipediaSlug": "ElevenLabs",
     "githubOrg": "elevenlabs",
     "signals": {
-      "attention7d": 7697,
-      "attentionDelta": 0.7,
-      "stars": 9428,
+      "attention7d": 7901,
+      "attentionDelta": 6.5,
+      "stars": 9437,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -31799,6 +31979,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1126.37
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1132.23
       }
     ],
     "quips": [
@@ -31836,9 +32020,9 @@
     "wikipediaSlug": "Scale_AI",
     "githubOrg": "scaleapi",
     "signals": {
-      "attention7d": 6609,
-      "attentionDelta": -10.6,
-      "stars": 3257,
+      "attention7d": 5902,
+      "attentionDelta": -28.5,
+      "stars": 3260,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -32479,6 +32663,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1527.84
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1493.01
       }
     ],
     "quips": [
@@ -32517,11 +32705,11 @@
     "githubOrg": "cohere-ai",
     "hfOrg": "CohereLabs",
     "signals": {
-      "attention7d": 2590,
-      "attentionDelta": -29.7,
-      "stars": 5568,
-      "hfDownloads30d": 492443,
-      "hfLikes": 11538,
+      "attention7d": 2576,
+      "attentionDelta": -24.1,
+      "stars": 5569,
+      "hfDownloads30d": 503392,
+      "hfLikes": 11515,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -33162,6 +33350,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1561.63
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1531.52
       }
     ],
     "quips": [
@@ -33199,9 +33391,9 @@
     "wikipediaSlug": "Groq",
     "githubOrg": "groq",
     "signals": {
-      "attention7d": 1886,
-      "attentionDelta": -1.1,
-      "stars": 4498,
+      "attention7d": 1910,
+      "attentionDelta": -1,
+      "stars": 4501,
       "hnMentions7d": 1
     },
     "priceHistory": [
@@ -33842,6 +34034,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1106.97
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1106.08
       }
     ],
     "quips": [
@@ -33878,8 +34074,8 @@
     "flavorText": "Hollywood pretends not to use them.",
     "wikipediaSlug": "Runway_(company)",
     "signals": {
-      "attention7d": 771,
-      "attentionDelta": -13.4,
+      "attention7d": 806,
+      "attentionDelta": -4.8,
       "hnMentions7d": 1
     },
     "priceHistory": [
@@ -34520,6 +34716,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 650.64
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 648.14
       }
     ],
     "quips": [
@@ -35187,6 +35387,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 350
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 350
       }
     ],
@@ -35857,6 +36061,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 65
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 65
       }
     ],
     "quips": [
@@ -36525,6 +36733,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 70
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 70
       }
     ],
@@ -37195,6 +37407,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 190
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 190
       }
     ],
     "quips": [
@@ -37863,6 +38079,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 240
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 240
       }
     ],
@@ -38533,6 +38753,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 90
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 90
       }
     ],
     "quips": [
@@ -39201,6 +39425,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 115
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 115
       }
     ],
@@ -39871,6 +40099,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 70
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 70
       }
     ],
     "quips": [
@@ -40539,6 +40771,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 85
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 85
       }
     ],
@@ -41209,6 +41445,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 100
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 100
       }
     ],
     "quips": [
@@ -41877,6 +42117,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 140
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 140
       }
     ],
@@ -42547,6 +42791,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 80
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 80
       }
     ],
     "quips": [
@@ -43215,6 +43463,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 170
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 170
       }
     ],
@@ -43885,6 +44137,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 320
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 320
       }
     ],
     "quips": [
@@ -44553,6 +44809,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 60
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 60
       }
     ],
@@ -45223,6 +45483,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 155
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 155
       }
     ],
     "quips": [
@@ -45891,6 +46155,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 90
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 90
       }
     ],
@@ -46561,6 +46829,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 130
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 130
       }
     ],
     "quips": [
@@ -47229,6 +47501,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 160
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 160
       }
     ],
@@ -47899,6 +48175,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 260
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 260
       }
     ],
     "quips": [
@@ -48567,6 +48847,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 180
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 180
       }
     ],
@@ -49237,6 +49521,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 200
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 200
       }
     ],
     "quips": [
@@ -49905,6 +50193,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 135
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 135
       }
     ],
@@ -50575,6 +50867,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 145
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 145
       }
     ],
     "quips": [
@@ -51243,6 +51539,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 80
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 80
       }
     ],
@@ -51913,6 +52213,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 11.25
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 11.25
       }
     ],
     "quips": [
@@ -51968,9 +52272,9 @@
     "wikipediaSlug": "Ian_Goodfellow",
     "openalexId": "A5004271128",
     "signals": {
-      "attention7d": 626,
-      "attentionDelta": -11,
-      "citations": 201348,
+      "attention7d": 658,
+      "attentionDelta": -3.2,
+      "citations": 201624,
       "hIndex": 66,
       "works": 116,
       "hnMentions7d": 0
@@ -52605,6 +52909,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 964.45
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 961.98
       }
     ],
     "quips": [
@@ -52633,7 +52941,7 @@
       "yearsInField": 40
     },
     "stats": {
-      "rating": 91,
+      "rating": 90,
       "innovation": 91,
       "influence": 98,
       "momentum": 95
@@ -52642,10 +52950,10 @@
     "wikipediaSlug": "Jürgen_Schmidhuber",
     "openalexId": "A5071172037",
     "signals": {
-      "attention7d": 1297,
-      "attentionDelta": 10.8,
-      "citations": 258130,
-      "hIndex": 114,
+      "attention7d": 1156,
+      "attentionDelta": -13.7,
+      "citations": 258499,
+      "hIndex": 115,
       "works": 617,
       "hnMentions7d": 0
     },
@@ -53279,6 +53587,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1392.17
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1353.96
       }
     ],
     "quips": [
@@ -53317,9 +53629,9 @@
     "wikipediaSlug": "Richard_S._Sutton",
     "openalexId": "A5004923102",
     "signals": {
-      "attention7d": 1255,
-      "attentionDelta": -7.7,
-      "citations": 77210,
+      "attention7d": 1278,
+      "attentionDelta": -7,
+      "citations": 77273,
       "hIndex": 74,
       "works": 243,
       "hnMentions7d": 0
@@ -53954,6 +54266,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1065.54
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1059.57
       }
     ],
     "quips": [
@@ -53982,7 +54298,7 @@
       "yearsInField": 12
     },
     "stats": {
-      "rating": 86,
+      "rating": 87,
       "innovation": 74,
       "influence": 66,
       "momentum": 68
@@ -53991,11 +54307,11 @@
     "wikipediaSlug": "Ashish_Vaswani",
     "openalexId": "A5103024730",
     "signals": {
-      "attention7d": 2561,
-      "attentionDelta": 14.7,
-      "citations": 151537,
-      "hIndex": 31,
-      "works": 62,
+      "attention7d": 3215,
+      "attentionDelta": 40.7,
+      "citations": 152397,
+      "hIndex": 32,
+      "works": 63,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -54628,6 +54944,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1245.02
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1307.27
       }
     ],
     "quips": [
@@ -54665,9 +54985,9 @@
     "wikipediaSlug": "Sepp_Hochreiter",
     "openalexId": "A5053148274",
     "signals": {
-      "attention7d": 171,
-      "attentionDelta": -12.3,
-      "citations": 199912,
+      "attention7d": 160,
+      "attentionDelta": -11.6,
+      "citations": 200228,
       "hIndex": 66,
       "works": 295,
       "hnMentions7d": 0
@@ -55302,6 +55622,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 987.32
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 978.16
       }
     ],
     "quips": [
@@ -55340,13 +55664,13 @@
     "openalexId": "A5024393893",
     "githubUser": "fchollet",
     "signals": {
-      "attention7d": 321,
-      "attentionDelta": -19.3,
-      "citations": 14465,
+      "attention7d": 297,
+      "attentionDelta": -28.8,
+      "citations": 14473,
       "hIndex": 47,
       "works": 244,
-      "stars": 36896,
-      "ghFollowers": 18621,
+      "stars": 36900,
+      "ghFollowers": 18637,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -55979,6 +56303,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 1260.48
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 1231.44
       }
     ],
     "quips": [
@@ -56015,8 +56343,8 @@
     "flavorText": "Optimized Doom, now optimizing AGI. Same energy.",
     "wikipediaSlug": "John_Carmack",
     "signals": {
-      "attention7d": 4534,
-      "attentionDelta": -2,
+      "attention7d": 4401,
+      "attentionDelta": -6,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -56649,6 +56977,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 866.26
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 862.1
       }
     ],
     "quips": [
@@ -56687,11 +57019,11 @@
     "githubOrg": "Stability-AI",
     "hfOrg": "stabilityai",
     "signals": {
-      "attention7d": 897,
-      "attentionDelta": -17.2,
-      "stars": 75028,
-      "hfDownloads30d": 7711179,
-      "hfLikes": 45537,
+      "attention7d": 892,
+      "attentionDelta": -17.8,
+      "stars": 75035,
+      "hfDownloads30d": 7733731,
+      "hfLikes": 44780,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -57324,6 +57656,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 641.98
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 632.84
       }
     ],
     "quips": [
@@ -57361,8 +57697,8 @@
     "dailyBlurb": "The purest bet in AI: tens of billions, zero products, one promise. Either historic or a cautionary tale.",
     "wikipediaSlug": "Safe_Superintelligence_Inc.",
     "signals": {
-      "attention7d": 3336,
-      "attentionDelta": -5.2,
+      "attention7d": 3152,
+      "attentionDelta": -17,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -57995,6 +58331,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 4145.79
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 4089.41
       }
     ],
     "quips": [
@@ -58032,8 +58372,8 @@
     "flavorText": "Twenty years of viral videos, one commercial product. Worth it.",
     "wikipediaSlug": "Boston_Dynamics",
     "signals": {
-      "attention7d": 1636,
-      "attentionDelta": -11.6,
+      "attention7d": 1724,
+      "attentionDelta": -4.5,
       "hnMentions7d": 0
     },
     "priceHistory": [
@@ -58666,6 +59006,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 750.12
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 747.42
       }
     ],
     "quips": [
@@ -59329,6 +59673,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 110
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 110
       }
     ],
@@ -59995,6 +60343,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 105
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 105
       }
     ],
     "quips": [
@@ -60659,6 +61011,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 65
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 65
       }
     ],
@@ -61325,6 +61681,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 125
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 125
       }
     ],
     "quips": [
@@ -61989,6 +62349,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 150
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 150
       }
     ],
@@ -62655,6 +63019,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 210
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 210
       }
     ],
     "quips": [
@@ -63319,6 +63687,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 280
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 280
       }
     ],
@@ -63985,6 +64357,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 220
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 220
       }
     ],
     "quips": [
@@ -64649,6 +65025,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 95
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 95
       }
     ],
@@ -65315,6 +65695,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 120
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 120
       }
     ],
     "quips": [
@@ -65979,6 +66363,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 75
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 75
       }
     ],
@@ -66645,6 +67033,10 @@
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
         "price": 120
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
+        "price": 120
       }
     ],
     "quips": [
@@ -67309,6 +67701,10 @@
       },
       {
         "timestamp": "2026-12-01T18:42:10.217Z",
+        "price": 300
+      },
+      {
+        "timestamp": "2026-12-02T23:55:28.742Z",
         "price": 300
       }
     ],
