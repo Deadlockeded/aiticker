@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Scaling Git at OpenAI",
-      "url": "https://news.ycombinator.com/item?id=50345924"
-    }
-  },
-  {
-    "date": "2026-11-03",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia – open-source auto-ontology",
-      "url": "https://news.ycombinator.com/item?id=50348962"
-    }
-  },
-  {
-    "date": "2026-11-03",
-    "artifactId": "the-wrapper",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "speridlabs/idol-sdk — Idol: a single image to 3D Gaussians. Inference SDK and demo.",
-      "url": "https://github.com/speridlabs/idol-sdk"
-    }
-  },
-  {
-    "date": "2026-11-03",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "url": "https://github.com/heydamir/unslop"
-    }
-  },
-  {
-    "date": "2026-11-04",
-    "artifactId": "the-compute-cluster",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI stocks slide as Texas governor result raises data center risks",
-      "url": "https://news.ycombinator.com/item?id=50362274"
-    }
-  },
-  {
-    "date": "2026-11-04",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Postman silently auto-installs AI plugins and attempts to share all API data",
-      "url": "https://news.ycombinator.com/item?id=50354960"
-    }
-  },
-  {
-    "date": "2026-11-04",
-    "artifactId": "the-jailbreak",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "Jailbreaking my car's navigation system just so I can change the time",
-      "url": "https://news.ycombinator.com/item?id=50339288"
-    }
-  },
-  {
-    "date": "2026-11-04",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "url": "https://github.com/heydamir/unslop"
-    }
-  },
-  {
     "date": "2026-11-05",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1205,6 +1125,46 @@
       "source": "gh",
       "headline": "sherwinvishesh/clara — Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a ",
       "url": "https://github.com/sherwinvishesh/clara"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://news.ycombinator.com/item?id=50736151"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Prelude 9B open European model",
+      "url": "https://news.ycombinator.com/item?id=50749376"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "artifactId": "the-paperclip",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://news.ycombinator.com/item?id=50713045"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "mocasus/unprompted — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporte",
+      "url": "https://github.com/mocasus/unprompted"
     }
   }
 ]
