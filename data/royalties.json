@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Altera Announces Agilex 2X, a Complete FPGA and SoC Portfolio",
-      "url": "https://news.ycombinator.com/item?id=50375653"
-    }
-  },
-  {
-    "date": "2026-11-05",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI is forcing us to pay off 40 years of technical debt",
-      "url": "https://news.ycombinator.com/item?id=50364336"
-    }
-  },
-  {
-    "date": "2026-11-05",
-    "artifactId": "the-exit",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "OpenAI to acquire Pierre Computer Company",
-      "url": "https://news.ycombinator.com/item?id=50366863"
-    }
-  },
-  {
-    "date": "2026-11-05",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "Balanov/uncut — The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/stdout, no silent cuts.",
-      "url": "https://github.com/Balanov/uncut"
-    }
-  },
-  {
     "date": "2026-11-06",
     "artifactId": "the-demo",
     "payoutPerCopy": 6,
@@ -1159,6 +1119,56 @@
   },
   {
     "date": "2026-12-04",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "mocasus/unprompted — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporte",
+      "url": "https://github.com/mocasus/unprompted"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "artifactId": "the-arxiv-timestamp",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://news.ycombinator.com/item?id=50767519"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://news.ycombinator.com/item?id=50762585"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "artifactId": "the-eval",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://news.ycombinator.com/item?id=50769052"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "artifactId": "the-jailbreak",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Claude still falls for old jailbreak exploits",
+      "url": "https://news.ycombinator.com/item?id=50764475"
+    }
+  },
+  {
+    "date": "2026-12-05",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
