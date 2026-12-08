@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "The end of Microsoft Research's AI Frontiers group",
-      "url": "https://news.ycombinator.com/item?id=50406563"
-    }
-  },
-  {
-    "date": "2026-11-08",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: Maple – Sub-2-BPW Moe Pruning to Run Gemma 4 26B at 45 TPS on a 6GB GPU",
-      "url": "https://news.ycombinator.com/item?id=50410253"
-    }
-  },
-  {
-    "date": "2026-11-08",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "sarpstar/cinecode — Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the ",
-      "url": "https://github.com/sarpstar/cinecode"
-    }
-  },
-  {
     "date": "2026-11-09",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1185,6 +1155,36 @@
       "source": "gh",
       "headline": "okimesem1983/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with Cha",
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://news.ycombinator.com/item?id=50793983"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Local LLM Development is here?",
+      "url": "https://news.ycombinator.com/item?id=50806994"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS"
     }
   }
 ]
