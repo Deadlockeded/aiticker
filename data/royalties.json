@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "artifactId": "the-arxiv-timestamp",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Foldable Flight: The Best Paper Airplanes",
-      "url": "https://news.ycombinator.com/item?id=50424581"
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Foldable Flight: The Best Paper Airplanes",
-      "url": "https://news.ycombinator.com/item?id=50424581"
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "artifactId": "the-exit",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "ClickHouse Acquires Xata",
-      "url": "https://news.ycombinator.com/item?id=50436706"
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "A primer on GPUs and kernel optimization",
-      "url": "https://news.ycombinator.com/item?id=50386246"
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "artifactId": "the-latency",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-      "url": "https://news.ycombinator.com/item?id=50427362"
-    }
-  },
-  {
-    "date": "2026-11-10",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "devvmhq/devvm — One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
-      "url": "https://github.com/devvmhq/devvm"
-    }
-  },
-  {
     "date": "2026-11-11",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1179,6 +1119,36 @@
   },
   {
     "date": "2026-12-09",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://news.ycombinator.com/item?id=50823377"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy fa",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  },
+  {
+    "date": "2026-12-10",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
