@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI usage generates a fragile codebase",
-      "url": "https://news.ycombinator.com/item?id=50438318"
-    }
-  },
-  {
-    "date": "2026-11-11",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI usage generates a fragile codebase",
-      "url": "https://news.ycombinator.com/item?id=50438318"
-    }
-  },
-  {
-    "date": "2026-11-11",
-    "artifactId": "the-paperclip",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "\"Jumping genes\" helped ants evolve after the extinction of the dinosaurs",
-      "url": "https://news.ycombinator.com/item?id=50414004"
-    }
-  },
-  {
     "date": "2026-11-12",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1155,6 +1125,46 @@
       "source": "gh",
       "headline": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "url": "https://github.com/DimitriFourny/vibeOS"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "artifactId": "ignore-previous-instructions",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "GitLab pushes a prompt injection to every instance",
+      "url": "https://news.ycombinator.com/item?id=50843712"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "artifactId": "the-alignment-chart",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Pretraining data can play a large role in misalignment",
+      "url": "https://news.ycombinator.com/item?id=50847451"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://news.ycombinator.com/item?id=50852005"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy fa",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
     }
   }
 ]
