@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Emacs in the Age of Magic",
-      "url": "https://news.ycombinator.com/item?id=50458208"
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "artifactId": "the-compute-cluster",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-      "url": "https://news.ycombinator.com/item?id=50455394"
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "My AI agents found an unmapped Maya site?",
-      "url": "https://news.ycombinator.com/item?id=50452455"
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "artifactId": "the-eval",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Faster Retrieval for Better, More Efficient RAG",
-      "url": "https://news.ycombinator.com/item?id=50455633"
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia is preparing to oust Jensen Huang",
-      "url": "https://news.ycombinator.com/item?id=50459703"
-    }
-  },
-  {
-    "date": "2026-11-12",
-    "artifactId": "the-leaderboard",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "Darling Development Update – Q4 2026",
-      "url": "https://news.ycombinator.com/item?id=50463103"
-    }
-  },
-  {
     "date": "2026-11-13",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1165,6 +1105,56 @@
       "source": "gh",
       "headline": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy fa",
       "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "artifactId": "the-arxiv-timestamp",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Detecting unreported random number generation in scientific papers",
+      "url": "https://news.ycombinator.com/item?id=50859662"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://news.ycombinator.com/item?id=50863065"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "artifactId": "the-latency",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://news.ycombinator.com/item?id=50854813"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy fa",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
   }
 ]
