@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "I'm making LLMs work on small and old devices",
-      "url": "https://news.ycombinator.com/item?id=50468888"
-    }
-  },
-  {
-    "date": "2026-11-13",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia employees petition to bring back Jensen Huang",
-      "url": "https://news.ycombinator.com/item?id=50477231"
-    }
-  },
-  {
-    "date": "2026-11-13",
-    "artifactId": "the-latency",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: RealtimeVAD – trading false positives for 110ms earlier end-of-speech",
-      "url": "https://news.ycombinator.com/item?id=50474586"
-    }
-  },
-  {
     "date": "2026-11-14",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1149,6 +1119,36 @@
   },
   {
     "date": "2026-12-12",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "artifactId": "the-arxiv-timestamp",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "I found re-used images in Alzheimer's papers",
+      "url": "https://news.ycombinator.com/item?id=50870018"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy fa",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  },
+  {
+    "date": "2026-12-13",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
