@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Reverse engineering my Coway air purifier to ditch the cloud",
-      "url": "https://news.ycombinator.com/item?id=50474959"
-    }
-  },
-  {
-    "date": "2026-11-14",
-    "artifactId": "the-eval",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Perplexity Decider v1.3: Training, eval, and use cases",
-      "url": "https://news.ycombinator.com/item?id=50488464"
-    }
-  },
-  {
-    "date": "2026-11-14",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-      "url": "https://news.ycombinator.com/item?id=50493251"
-    }
-  },
-  {
     "date": "2026-11-15",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1149,6 +1119,76 @@
   },
   {
     "date": "2026-12-13",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-demo",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://news.ycombinator.com/item?id=50890206"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "GPUI Kit 1.0",
+      "url": "https://news.ycombinator.com/item?id=50890140"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-latency",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://news.ycombinator.com/item?id=50854813"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "url": "https://news.ycombinator.com/item?id=50892628"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-14",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
