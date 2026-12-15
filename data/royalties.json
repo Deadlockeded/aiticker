@@ -1,34 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-15",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Lovable apps expose passport details and more than 200K private messages",
-      "url": "https://news.ycombinator.com/item?id=50499017"
-    }
-  },
-  {
-    "date": "2026-11-15",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "trackboatwrightplan/GitHub-Copilot-app — The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and la",
-      "url": "https://github.com/trackboatwrightplan/GitHub-Copilot-app"
-    }
-  },
-  {
     "date": "2026-11-16",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1189,6 +1160,66 @@
   },
   {
     "date": "2026-12-14",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://news.ycombinator.com/item?id=50906936"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Go Contributions in the LLM Era",
+      "url": "https://news.ycombinator.com/item?id=50905666"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://news.ycombinator.com/item?id=50906026"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+      "url": "https://news.ycombinator.com/item?id=50910147"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-15",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
