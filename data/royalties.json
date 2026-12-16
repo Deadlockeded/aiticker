@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-16",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "A short explainer on how El Niño works [video]",
-      "url": "https://news.ycombinator.com/item?id=50509308"
-    }
-  },
-  {
-    "date": "2026-11-16",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "What's Next for Nvidia?",
-      "url": "https://news.ycombinator.com/item?id=50512235"
-    }
-  },
-  {
-    "date": "2026-11-16",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "hitkeeen/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT",
-      "url": "https://github.com/hitkeeen/blender-ai-mcp-addon"
-    }
-  },
-  {
     "date": "2026-11-17",
     "artifactId": "the-arxiv-timestamp",
     "payoutPerCopy": 6,
@@ -1220,6 +1181,66 @@
   },
   {
     "date": "2026-12-15",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "artifactId": "agi-in-two-weeks",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://news.ycombinator.com/item?id=50914988"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://news.ycombinator.com/item?id=50914919"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "artifactId": "the-conference-badge",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://news.ycombinator.com/item?id=50918608"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Go Contributions in the LLM Era",
+      "url": "https://news.ycombinator.com/item?id=50905666"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-16",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
