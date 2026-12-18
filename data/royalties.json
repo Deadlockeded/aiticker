@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Google DeepMind"
-    }
-  },
-  {
-    "date": "2026-11-18",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Google's AI answers reducing search traffic by 40%",
-      "url": "https://news.ycombinator.com/item?id=50540178"
-    }
-  },
-  {
-    "date": "2026-11-18",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
-      "url": "https://news.ycombinator.com/item?id=50534631"
-    }
-  },
-  {
-    "date": "2026-11-18",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "credoksopho1984/blender-ai-copilot-studio — An AI copilot and MCP server for Blender that turns plain-language briefs into scene operations—",
-      "url": "https://github.com/credoksopho1984/blender-ai-copilot-studio"
-    }
-  },
-  {
     "date": "2026-11-19",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1228,6 +1189,36 @@
       "source": "gh",
       "headline": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "xsser/agx — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS M",
+      "url": "https://github.com/xsser/agx"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable work",
+      "url": "https://github.com/nexu-io/opentv"
     }
   }
 ]
