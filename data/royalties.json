@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Seven new models at scalable price-performance",
-      "url": "https://news.ycombinator.com/item?id=50548021"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "artifactId": "the-exit",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Palo Alto Networks to Acquire Applied Compute for $4.5B",
-      "url": "https://news.ycombinator.com/item?id=50554009"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "artifactId": "the-latency",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: Open-source, real-time object tracking for live video feeds",
-      "url": "https://news.ycombinator.com/item?id=50523377"
-    }
-  },
-  {
     "date": "2026-11-20",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1213,6 +1174,65 @@
   },
   {
     "date": "2026-12-18",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable work",
+      "url": "https://github.com/nexu-io/opentv"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "artifactId": "the-arxiv-timestamp",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://news.ycombinator.com/item?id=50954980"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "artifactId": "the-benchmark",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "wiki",
+      "headline": "Anthropic"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Expanding our safeguards on AI research",
+      "url": "https://news.ycombinator.com/item?id=50960304"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "artifactId": "the-latency",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://news.ycombinator.com/item?id=50958326"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "artifactId": "the-token",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://news.ycombinator.com/item?id=50958326"
+    }
+  },
+  {
+    "date": "2026-12-19",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
