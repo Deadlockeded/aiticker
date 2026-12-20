@@ -1,64 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "What Comes After AGI?",
-      "url": "https://news.ycombinator.com/item?id=50569519"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "artifactId": "as-an-ai",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "ChatGPT for SNES",
-      "url": "https://news.ycombinator.com/item?id=50568548"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "The 98% Slot Machine: How Paid Advertising Became an Extraction Tax",
-      "url": "https://news.ycombinator.com/item?id=50564159"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "artifactId": "the-leaderboard",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "url": "https://news.ycombinator.com/item?id=50562320"
-    }
-  },
-  {
-    "date": "2026-11-20",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "bookwjitchieni1986/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works wi",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon"
-    }
-  },
-  {
     "date": "2026-11-21",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1233,6 +1174,56 @@
   },
   {
     "date": "2026-12-19",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable work",
+      "url": "https://github.com/nexu-io/opentv"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Claudnt: A chatbot that refuses every request",
+      "url": "https://news.ycombinator.com/item?id=50972693"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "artifactId": "the-conference-badge",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Notes from atop the A.I. summit",
+      "url": "https://news.ycombinator.com/item?id=50951469"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "City Wikis could make the internet kinda fun again",
+      "url": "https://news.ycombinator.com/item?id=50955613"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "artifactId": "the-token",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://news.ycombinator.com/item?id=50972876"
+    }
+  },
+  {
+    "date": "2026-12-20",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
