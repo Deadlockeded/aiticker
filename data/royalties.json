@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "OpenAI"
-    }
-  },
-  {
-    "date": "2026-11-22",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "url": "https://news.ycombinator.com/item?id=50582069"
-    }
-  },
-  {
-    "date": "2026-11-22",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: Compile the same source for GPUs and CPUs",
-      "url": "https://news.ycombinator.com/item?id=50487155"
-    }
-  },
-  {
-    "date": "2026-11-22",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "bookwjitchieni1986/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works wi",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon"
-    }
-  },
-  {
     "date": "2026-11-23",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1210,6 +1171,55 @@
       "source": "hn",
       "headline": "Anthropic's developer backlash has officially broken a GitHub record",
       "url": "https://news.ycombinator.com/item?id=50983734"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "artifactId": "the-benchmark",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "wiki",
+      "headline": "Mistral"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://news.ycombinator.com/item?id=50996047"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://news.ycombinator.com/item?id=50995231"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "artifactId": "the-latency",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://news.ycombinator.com/item?id=51000025"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "artifactId": "the-token",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "\"I can't give you that tokenizer\"",
+      "url": "https://news.ycombinator.com/item?id=50999227"
     }
   }
 ]
