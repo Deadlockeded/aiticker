@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-23",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://news.ycombinator.com/item?id=50603845"
-    }
-  },
-  {
-    "date": "2026-11-23",
-    "artifactId": "the-eval",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-      "url": "https://news.ycombinator.com/item?id=50547698"
-    }
-  },
-  {
-    "date": "2026-11-23",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "bookwjitchieni1986/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works wi",
-      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon"
-    }
-  },
-  {
     "date": "2026-11-24",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1220,6 +1181,45 @@
       "source": "hn",
       "headline": "\"I can't give you that tokenizer\"",
       "url": "https://news.ycombinator.com/item?id=50999227"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "url": "https://news.ycombinator.com/item?id=51018766"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "artifactId": "the-benchmark",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "wiki",
+      "headline": "Mistral"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://news.ycombinator.com/item?id=51008586"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "challmy/Sharkode — 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-comme",
+      "url": "https://github.com/challmy/Sharkode"
     }
   }
 ]
