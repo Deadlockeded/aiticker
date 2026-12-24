@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Becoming a Magician",
-      "url": "https://news.ycombinator.com/item?id=50606611"
-    }
-  },
-  {
-    "date": "2026-11-24",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-24",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
-      "url": "https://news.ycombinator.com/item?id=50615308"
-    }
-  },
-  {
-    "date": "2026-11-24",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://news.ycombinator.com/item?id=50611576"
-    }
-  },
-  {
-    "date": "2026-11-24",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    }
-  },
-  {
     "date": "2026-11-25",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1220,6 +1171,55 @@
       "source": "gh",
       "headline": "challmy/Sharkode — 用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-comme",
       "url": "https://github.com/challmy/Sharkode"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "artifactId": "the-benchmark",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "wiki",
+      "headline": "Mistral"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://news.ycombinator.com/item?id=51030873"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "artifactId": "the-eval",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://news.ycombinator.com/item?id=51030851"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://news.ycombinator.com/item?id=51025260"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pir",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
     }
   }
 ]
