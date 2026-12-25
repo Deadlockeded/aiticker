@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "artifactId": "the-demo",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://news.ycombinator.com/item?id=50634658"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Ternary Bonsai 2.5 27B",
-      "url": "https://news.ycombinator.com/item?id=50633922"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://news.ycombinator.com/item?id=50638503"
-    }
-  },
-  {
-    "date": "2026-11-25",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    }
-  },
-  {
     "date": "2026-11-26",
     "artifactId": "the-benchmark",
     "payoutPerCopy": 8,
@@ -1214,6 +1165,45 @@
   },
   {
     "date": "2026-12-24",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pir",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "artifactId": "the-benchmark",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "wiki",
+      "headline": "Mistral"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://news.ycombinator.com/item?id=51027595"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://news.ycombinator.com/item?id=51036170"
+    }
+  },
+  {
+    "date": "2026-12-25",
     "artifactId": "the-wrapper",
     "payoutPerCopy": 8,
     "receipt": {
