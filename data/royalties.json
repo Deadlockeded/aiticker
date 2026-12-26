@@ -1,34 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "artifactId": "the-benchmark",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "wiki",
-      "headline": "Anthropic"
-    }
-  },
-  {
-    "date": "2026-11-26",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://news.ycombinator.com/item?id=50647673"
-    }
-  },
-  {
-    "date": "2026-11-26",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    }
-  },
-  {
     "date": "2026-11-27",
     "artifactId": "agi-in-two-weeks",
     "payoutPerCopy": 6,
@@ -1204,6 +1175,46 @@
   },
   {
     "date": "2026-12-25",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pir",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "artifactId": "the-compute-cluster",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://news.ycombinator.com/item?id=51051727"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://news.ycombinator.com/item?id=51027595"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "The Grug Brained Developer (2022)",
+      "url": "https://news.ycombinator.com/item?id=51049398"
+    }
+  },
+  {
+    "date": "2026-12-26",
     "artifactId": "the-wrapper",
     "payoutPerCopy": 8,
     "receipt": {
