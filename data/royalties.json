@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Claude sabotaging SOTA ML research tasks",
-      "url": "https://news.ycombinator.com/item?id=50664325"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "AI made self-hosting fun again",
-      "url": "https://news.ycombinator.com/item?id=50660180"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "artifactId": "the-leaderboard",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "url": "https://news.ycombinator.com/item?id=50657530"
-    }
-  },
-  {
-    "date": "2026-11-27",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with",
-      "url": "https://github.com/EL4CTEO/fast-anything"
-    }
-  },
-  {
     "date": "2026-11-28",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1221,6 +1181,56 @@
       "source": "gh",
       "headline": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pir",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://news.ycombinator.com/item?id=51062875"
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://news.ycombinator.com/item?id=51070459"
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "url": "https://news.ycombinator.com/item?id=51036435"
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "artifactId": "the-stochastic-parrot",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Parrot – Find tests that pass without testing anything",
+      "url": "https://news.ycombinator.com/item?id=51070233"
+    }
+  },
+  {
+    "date": "2026-12-27",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "gwevans/skills — Skills for coding agents",
+      "url": "https://github.com/gwevans/skills"
     }
   }
 ]
