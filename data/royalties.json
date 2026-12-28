@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://news.ycombinator.com/item?id=50672565"
-    }
-  },
-  {
-    "date": "2026-11-28",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "nexu-io/opengame — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude C",
-      "url": "https://github.com/nexu-io/opengame"
-    }
-  },
-  {
     "date": "2026-11-29",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1225,6 +1205,36 @@
   },
   {
     "date": "2026-12-27",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "gwevans/skills — Skills for coding agents",
+      "url": "https://github.com/gwevans/skills"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://news.ycombinator.com/item?id=51073598"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "https://news.ycombinator.com/item?id=51075712"
+    }
+  },
+  {
+    "date": "2026-12-28",
     "artifactId": "vibe-coding",
     "payoutPerCopy": 8,
     "receipt": {
