@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://news.ycombinator.com/item?id=50678901"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "nexu-io/opengame — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude C",
-      "url": "https://github.com/nexu-io/opengame"
-    }
-  },
-  {
     "date": "2026-11-30",
     "artifactId": "as-an-ai",
     "payoutPerCopy": 6,
@@ -1241,6 +1221,46 @@
       "source": "gh",
       "headline": "gwevans/skills — Skills for coding agents",
       "url": "https://github.com/gwevans/skills"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "artifactId": "agi-in-two-weeks",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://news.ycombinator.com/item?id=51085018"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "US launches airstrikes on Cuba",
+      "url": "https://news.ycombinator.com/item?id=51083354"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "artifactId": "the-gpu",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://news.ycombinator.com/item?id=51079151"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Het-Bhavsar/loop0 — An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firm",
+      "url": "https://github.com/Het-Bhavsar/loop0"
     }
   }
 ]
