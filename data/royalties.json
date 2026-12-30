@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "artifactId": "as-an-ai",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://news.ycombinator.com/item?id=50635246"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "Why I can't sell you a €1 email inbox",
-      "url": "https://news.ycombinator.com/item?id=50690685"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://news.ycombinator.com/item?id=50694304"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "artifactId": "the-leaderboard",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "Self-hosted software development factory",
-      "url": "https://news.ycombinator.com/item?id=50693617"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "artifactId": "the-token",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://news.ycombinator.com/item?id=50694426"
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Deep",
-      "url": "https://github.com/nexu-io/opengame"
-    }
-  },
-  {
     "date": "2026-12-01",
     "artifactId": "the-em-dash",
     "payoutPerCopy": 4,
@@ -1255,6 +1195,36 @@
   },
   {
     "date": "2026-12-29",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "Het-Bhavsar/loop0 — An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firm",
+      "url": "https://github.com/Het-Bhavsar/loop0"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "artifactId": "as-an-ai",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "ChatGPT is not your friend",
+      "url": "https://news.ycombinator.com/item?id=51112813"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://news.ycombinator.com/item?id=51105330"
+    }
+  },
+  {
+    "date": "2026-12-30",
     "artifactId": "the-wrapper",
     "payoutPerCopy": 8,
     "receipt": {
