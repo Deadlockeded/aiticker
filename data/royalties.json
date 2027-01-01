@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "artifactId": "agi-in-two-weeks",
-    "payoutPerCopy": 6,
-    "receipt": {
-      "source": "hn",
-      "headline": "Kagi Us-East4 Outage",
-      "url": "https://news.ycombinator.com/item?id=50733106"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "artifactId": "the-compute-cluster",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://news.ycombinator.com/item?id=50730556"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "artifactId": "the-em-dash",
-    "payoutPerCopy": 4,
-    "receipt": {
-      "source": "hn",
-      "headline": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://news.ycombinator.com/item?id=50726701"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "artifactId": "the-gpu",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "hn",
-      "headline": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://news.ycombinator.com/item?id=50730556"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "artifactId": "the-leaderboard",
-    "payoutPerCopy": 10,
-    "receipt": {
-      "source": "hn",
-      "headline": "The end of freelance web development",
-      "url": "https://news.ycombinator.com/item?id=50732864"
-    }
-  },
-  {
-    "date": "2026-12-02",
-    "artifactId": "vibe-coding",
-    "payoutPerCopy": 8,
-    "receipt": {
-      "source": "gh",
-      "headline": "sherwinvishesh/clara — Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a ",
-      "url": "https://github.com/sherwinvishesh/clara"
-    }
-  },
-  {
     "date": "2026-12-04",
     "artifactId": "as-an-ai",
     "payoutPerCopy": 6,
@@ -1221,6 +1161,36 @@
       "source": "hn",
       "headline": "Ladybird is now available for Windows",
       "url": "https://news.ycombinator.com/item?id=51120999"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "artifactId": "the-arxiv-timestamp",
+    "payoutPerCopy": 6,
+    "receipt": {
+      "source": "hn",
+      "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://news.ycombinator.com/item?id=51139415"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://news.ycombinator.com/item?id=51136885"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "s-kris/transfuse — A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "url": "https://github.com/s-kris/transfuse"
     }
   }
 ]
