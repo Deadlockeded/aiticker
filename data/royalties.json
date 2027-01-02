@@ -1192,5 +1192,55 @@
       "headline": "s-kris/transfuse — A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
       "url": "https://github.com/s-kris/transfuse"
     }
+  },
+  {
+    "date": "2027-01-02",
+    "artifactId": "the-em-dash",
+    "payoutPerCopy": 4,
+    "receipt": {
+      "source": "hn",
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://news.ycombinator.com/item?id=51136885"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "artifactId": "the-eval",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "hn",
+      "headline": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://news.ycombinator.com/item?id=51156787"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "artifactId": "the-leaderboard",
+    "payoutPerCopy": 10,
+    "receipt": {
+      "source": "hn",
+      "headline": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "artifactId": "the-wrapper",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "s-kris/transfuse — A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "url": "https://github.com/s-kris/transfuse"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "artifactId": "vibe-coding",
+    "payoutPerCopy": 8,
+    "receipt": {
+      "source": "gh",
+      "headline": "yasirnoori/unslop-dashboard — A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "url": "https://github.com/yasirnoori/unslop-dashboard"
+    }
   }
 ]
